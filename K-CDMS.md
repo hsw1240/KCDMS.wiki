@@ -8,3 +8,6 @@ Welcome to the KICT Comprehensive Data Management System (CDMS)
 <a href='http://file.hermesys.co.kr/multidimriver/data/kcdms_inventory/42/' target='_blank'>
 새창 링크 테스트
 </a>
+
+
+<a href="http://file.hermesys.co.kr/multidimriver/data/kcdms_inventory/42/" onclick="return ! window.open(this.href);">Open in a new window</a>
