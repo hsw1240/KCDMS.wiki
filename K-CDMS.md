@@ -11,3 +11,5 @@ Welcome to the KICT Comprehensive Data Management System (CDMS)
 
 
 <a href="http://file.hermesys.co.kr/multidimriver/data/kcdms_inventory/42/" onclick="return ! window.open(this.href);">Open in a new window</a>
+
+<a href="#" onclick="return ! window.open(alert('a'));">code test</a>
