@@ -1,1 +1,1 @@
-<a href="http://wwww.naver.com">Side Menu</a>
+<a href="http://www.naver.com">Side Menu</a>
