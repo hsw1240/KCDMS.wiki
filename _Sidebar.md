@@ -1,1 +1,1 @@
-**## <a href="http://www.naver.com">Download</a>**
+**## <a href="http://210.92.123.148:8070/kcdms/sub_2_1.html">Download</a>**
