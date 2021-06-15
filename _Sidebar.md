@@ -1,1 +1,1 @@
-**## <a href="http://210.92.123.148:8070/kcdms/sub_2_1.html">행정구역단위 Download</a>**
+**## <a href="http://210.92.123.148:8070/kcdms/sub_2_1.html">Download</a>**
